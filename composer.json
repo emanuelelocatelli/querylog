@@ -1,0 +1,27 @@
+{
+    "name": "emanuele/querylog-sql",
+    "description": "Log non-SELECT SQL queries to rotating files with daily gzip.",
+    "type": "library",
+    "license": "MIT",
+    "version": "1.0.0",
+    "require": {
+        "php": "^8.2",
+        "illuminate/console": "^11.0",
+        "illuminate/database": "^11.0",
+        "illuminate/support": "^11.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Emanuele\\QuerylogSql\\": "src/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Emanuele\\QuerylogSql\\QueryLogServiceProvider"
+            ]
+        }
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
